@@ -2394,6 +2394,7 @@ openx.com, 561621168, DIRECT, 6a698e2ec38604c6
 ##openx##
 ##vungle or liftoff##
 vungle.com,67681bb9dedcad00113cf7dd,DIRECT,c107d686becd2d77
+vungle.com,[yourLiftoffPublisherAccountID],DIRECT,c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
 Contextweb.com,562852,RESELLER,89ff185a4c4e857c
 Media.net,8CU12AQ1Y,RESELLER
@@ -2506,7 +2507,6 @@ inmobi.com,ec6f6ceb8bb1440ba5455644ec96c275,RESELLER,83e75a7ae333ca9d
 kargo.com,9101,RESELLER,98ccdd9948ed08da
 kargo.com,9186,RESELLER,98ccdd9948ed08da
 kidoz.net,15127,RESELLER,a109366414b7335e
-liftoff.ai,[yourLiftoffPublisherAccountID],DIRECT,c107d686becd2d77
 lijit.com,273050,RESELLER,fafdf38b16bf6b2b
 lijit.com,400766,RESELLER,fafdf38b16bf6b2b
 lijit.com,417620,RESELLER,fafdf38b16bf6b2b
